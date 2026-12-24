@@ -1,0 +1,38 @@
+{
+  "eos_id": "eos3wac",
+  "slug": "moldeberta-smiles-encoder",
+  "task": "Representation",
+  "subtask": "Featurization",
+  "status": "pointers_only",
+  "caveat": "Pretrained to predict molecular descriptors computed from the SMILES, not measured values. The authors' dataset page also holds a 10M set, which these weights did not use.",
+  "licence_note": "The authors label their copy CC BY-NC-ND 4.0. PubChem, where the molecules come from, sets no single licence, so NOASSERTION is kept from the October record.",
+  "label_origin": "none",
+  "negatives": "none",
+  "training_subset": "none",
+  "data_match": "none",
+  "libraries": [
+    {
+      "name": "moldeberta-pubchem-123m",
+      "status": "pointer",
+      "dataset_role": "supervised-pretraining",
+      "dataset": "PubChem SMILES as published by the MolDeBERTa authors, 123M set",
+      "n_compounds": 123000000,
+      "label_type": "continuous",
+      "label_rule": "molecular descriptors computed from the SMILES (multi-task regression)",
+      "label_origin": "computed",
+      "reason_code": "public_dataset",
+      "reason": "Public on Hugging Face: 123 million molecules, 3.6 GB.",
+      "dataset_url": "https://huggingface.co/datasets/SaeedLab/MolDeBERTa/tree/main/123M",
+      "data_license": "NOASSERTION",
+      "data_license_basis": "database-terms",
+      "evidence": "The shipped model.safetensors is identical to SaeedLab/MolDeBERTa-base-123M-mtr (sha256 adec0efa); the dataset card describes the 123M set as the full PubChem database. Download date: paper (bioRxiv 2026.02.15.706011), section 3.4.",
+      "confidence": "high",
+      "note": "The authors downloaded PubChem in December 2025."
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and tables)",
+    "collected": "October 2026",
+    "converted": "2026-12-24"
+  }
+}
